@@ -1,0 +1,21 @@
+﻿@page "/profile"
+
+<h2>Student Profile</h2>
+
+<!-- Student Photo -->
+<img src="@photoPath"
+     alt="Student Photo"
+     style="max-width:200px; border-radius:12px; margin-bottom:15px;" />
+
+<!-- Student Information -->
+<p><strong>Name:</strong> @studentName</p>
+<p><strong>Course:</strong> @courseName</p>
+<p><strong>Batch Year:</strong> @batchYear</p>
+
+@code {
+    // Static variables
+    string photoPath = "https://pics.craiyon.com/2024-12-07/RA68XRCaTFmV9BrUoqsvCA.webp";   
+    string studentName = "Aashish Khadka";
+    string courseName = ".NET MAUI Hybrid Training";
+    string batchYear = "2025";
+}
